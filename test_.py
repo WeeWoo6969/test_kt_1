@@ -21,6 +21,7 @@ class testIsCorrectTypes:
     @pytest.mark.skip(reason="Wrong day")
     def test_saturday_types_skip(self):
         pass
+    
 class TestSubjects:
 
     def test_subjects_monday_order(self, schedule):
